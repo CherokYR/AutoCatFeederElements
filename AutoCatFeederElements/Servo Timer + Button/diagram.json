@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 19.8, "left": -135, "attrs": {} },
+    { "type": "wokwi-ds1307", "id": "rtc1", "top": -139.8, "left": -163.1, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servo1", "top": 84.4, "left": 192, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -61,
+      "left": 240,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "rtc1:5V", "uno:5V", "red", [ "h0" ] ],
+    [ "rtc1:SDA", "uno:A4", "green", [ "h0" ] ],
+    [ "rtc1:SCL", "uno:A5", "green", [ "h0" ] ],
+    [ "rtc1:GND", "uno:GND.1", "black", [ "h0" ] ],
+    [ "servo1:V+", "uno:5V", "green", [ "h0" ] ],
+    [ "servo1:GND", "uno:GND.2", "black", [ "h0" ] ],
+    [ "servo1:PWM", "uno:6", "green", [ "h0" ] ],
+    [ "btn1:1.l", "uno:7", "green", [ "h0" ] ],
+    [ "btn1:2.l", "uno:GND.3", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
